@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ventana">
+
+    <div class="barra-titulo">
+        SEGURIDAD
+    </div>
+
+    <div class="caja-credenciales">
+        <div class="fila">
+            <label>USUARIO:</label>
+            <input type="text">
+
+            <label class="derecha">CONTRASEÑA ASIGNADA:</label>
+            <input type="password">
+        </div>
+    </div>
+
+    <fieldset class="panel">
+        <div class="fila">
+            <label>NOMBRE COMPLETO:</label>
+            <input type="text" class="largo">
+        </div>
+
+        <div class="fila">
+            <label>DESCRIPCIÓN:</label>
+            <textarea></textarea>
+        </div>
+
+        <div class="fila">
+            <label>TIPO DE USUARIO:</label>
+            <div class="radios">
+                <label><input type="radio" name="tipo"> Operador</label>
+                <label><input type="radio" name="tipo"> Administrador</label>
+            </div>
+        </div>
+    </fieldset>
+
+    <div class="barra-botones">
+
+        <button class="boton-pixel" disabled><span>Primero</span></button>
+        <button class="boton-pixel" disabled><span>Anterior</span></button>
+        <button class="boton-pixel" disabled><span>Siguiente</span></button>
+        <button class="boton-pixel" disabled><span>Último</span></button>
+        <button class="boton-pixel" disabled><span>Nuevo</span></button>
+        <button class="boton-pixel" disabled><span>Editar</span></button>
+
+        <button class="boton-pixel">
+            <span class="acceso">Guardar</span>
+        </button>
+
+        <button class="boton-pixel">
+            <span class="acceso">Deshacer</span>
+        </button>
+
+        <button class="boton-pixel">
+            <span class="acceso">Salir</span>
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>
